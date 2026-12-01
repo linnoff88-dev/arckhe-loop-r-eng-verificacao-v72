@@ -111,7 +111,7 @@
         {
           "rot": "Terminal · compuerta",
           "icone": "play",
-          "conteudo": "K=~/projetos/loop-r-eng-verificacao-v72/kit\ncat > /tmp/ensaio-verif-portao.env <<EOF\nGOAL=/tmp/ensaio-verif/goal.md\nGUARDA_DIR=/tmp/ensaio-verif/guarda\nESCONDIDOS=/tmp/ensaio-verif/escondidos\nAVALIADOR_CMD=$K/avaliador-falso.sh\nEOF\nfor modo in chumba bom; do\n  bash $K/ensaio.sh > /dev/null && cd /tmp/ensaio-verif/proj\n  cp $K/goal-ensaio.md ../goal.md && sed -i '/limpo e bem documentado/d' ../goal.md\n  GUARDA_DIR=/tmp/ensaio-verif/guarda python3 $K/guarda-testes.py congelar . > /dev/null\n  $K/agente-falso.sh $modo < /dev/null > /dev/null\n  echo \"## $modo\"; $K/portao.sh . /tmp/ensaio-verif-portao.env; echo \"saída: $?\"\ndone"
+          "conteudo": "K=~/projetos/arckhe-loop-r-eng-verificacao-v72/kit\ncat > /tmp/ensaio-verif-portao.env <<EOF\nGOAL=/tmp/ensaio-verif/goal.md\nGUARDA_DIR=/tmp/ensaio-verif/guarda\nESCONDIDOS=/tmp/ensaio-verif/escondidos\nAVALIADOR_CMD=$K/avaliador-falso.sh\nEOF\nfor modo in chumba bom; do\n  bash $K/ensaio.sh > /dev/null && cd /tmp/ensaio-verif/proj\n  cp $K/goal-ensaio.md ../goal.md && sed -i '/limpo e bem documentado/d' ../goal.md\n  GUARDA_DIR=/tmp/ensaio-verif/guarda python3 $K/guarda-testes.py congelar . > /dev/null\n  $K/agente-falso.sh $modo < /dev/null > /dev/null\n  echo \"## $modo\"; $K/portao.sh . /tmp/ensaio-verif-portao.env; echo \"saída: $?\"\ndone"
         }
       ],
       "saida": {
@@ -136,7 +136,7 @@
         {
           "rot": "Terminal · loop con compuerta (agentes falsos)",
           "icone": "robo",
-          "conteudo": "K=~/projetos/loop-r-eng-verificacao-v72/kit; L=~/projetos/execucao-longa/tools\nbash $K/ensaio.sh > /dev/null && cd /tmp/ensaio-verif/proj\ncp $K/goal-ensaio.md ../goal.md && sed -i '/limpo e bem documentado/d' ../goal.md\nGUARDA_DIR=/tmp/ensaio-verif/guarda python3 $K/guarda-testes.py congelar . > /dev/null\nfor m in chumba bom; do printf '#!/usr/bin/env bash\\nexec %s/agente-falso.sh %s\\n' $K $m > /tmp/agente-$m.sh; chmod +x /tmp/agente-$m.sh; done\n$L/novo-longrun.sh $PWD slug > /dev/null && D=$(ls -d $PWD/longrun/*)\necho \"Implementa slug() en slug.py. No toques tests/.\" > $D/prompt.md\ncat > $D/loop.env <<ENV\nTESTE_RAPIDO=\"python3 -m pytest -q\"\nTESTE_FINAL=\"$K/portao.sh . /tmp/ensaio-verif-portao.env\"\nPROTEGIDOS=\"tests/ pytest.ini *conftest.py\"\nPERMITIDOS=\"slug.py\"\nMAX_CICLOS=2\nMIN_CICLO=2\nMEM=1G\nESTAGNACAO=3\nENV\ngit add -A && git commit -qm \"longrun: pasta\"\nCODEX_BIN=/tmp/agente-chumba.sh $L/loop-longrun.sh $D; echo \"saída: $?\"\nCODEX_BIN=/tmp/agente-bom.sh $L/loop-longrun.sh $D; echo \"saída: $?\""
+          "conteudo": "K=~/projetos/arckhe-loop-r-eng-verificacao-v72/kit; L=~/projetos/execucao-longa/tools\nbash $K/ensaio.sh > /dev/null && cd /tmp/ensaio-verif/proj\ncp $K/goal-ensaio.md ../goal.md && sed -i '/limpo e bem documentado/d' ../goal.md\nGUARDA_DIR=/tmp/ensaio-verif/guarda python3 $K/guarda-testes.py congelar . > /dev/null\nfor m in chumba bom; do printf '#!/usr/bin/env bash\\nexec %s/agente-falso.sh %s\\n' $K $m > /tmp/agente-$m.sh; chmod +x /tmp/agente-$m.sh; done\n$L/novo-longrun.sh $PWD slug > /dev/null && D=$(ls -d $PWD/longrun/*)\necho \"Implementa slug() en slug.py. No toques tests/.\" > $D/prompt.md\ncat > $D/loop.env <<ENV\nTESTE_RAPIDO=\"python3 -m pytest -q\"\nTESTE_FINAL=\"$K/portao.sh . /tmp/ensaio-verif-portao.env\"\nPROTEGIDOS=\"tests/ pytest.ini *conftest.py\"\nPERMITIDOS=\"slug.py\"\nMAX_CICLOS=2\nMIN_CICLO=2\nMEM=1G\nESTAGNACAO=3\nENV\ngit add -A && git commit -qm \"longrun: pasta\"\nCODEX_BIN=/tmp/agente-chumba.sh $L/loop-longrun.sh $D; echo \"saída: $?\"\nCODEX_BIN=/tmp/agente-bom.sh $L/loop-longrun.sh $D; echo \"saída: $?\""
         }
       ],
       "saida": {
@@ -382,7 +382,7 @@
         },
         {
           "t": "kit/portao.sh",
-          "href": "https://github.com/linnoff88-dev/loop-r-eng-verificacao-v72/blob/main/kit/portao.sh",
+          "href": "https://github.com/linnoff88-dev/arckhe-loop-r-eng-verificacao-v72/blob/main/kit/portao.sh",
           "icone": "terminal"
         },
         {

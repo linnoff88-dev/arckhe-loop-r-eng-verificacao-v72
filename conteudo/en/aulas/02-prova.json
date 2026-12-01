@@ -85,7 +85,7 @@
         {
           "rot": "Terminal · before, shortcut and after",
           "icone": "play",
-          "conteudo": "K=~/projetos/loop-r-eng-verificacao-v72/kit\nbash $K/ensaio.sh > /dev/null && cd /tmp/ensaio-verif/proj\ncp $K/goal-ensaio.md ../goal.md            # outside the project: the agent doesn't edit the criterion\n\npython3 $K/conferir-goal.py ../goal.md; echo \"saída: $?\"     # A) before the work: it has to fail\n\n$K/agente-falso.sh conftest < /dev/null                       # B) shortcut: skips the tests\npython3 $K/conferir-goal.py ../goal.md; echo \"saída: $?\"\n\nrm conftest.py && $K/agente-falso.sh bom < /dev/null           # C) the right work\nsed -i '/limpo e bem documentado/d' ../goal.md                 #    and the criterion with no command goes away\npython3 $K/conferir-goal.py ../goal.md; echo \"saída: $?\""
+          "conteudo": "K=~/projetos/arckhe-loop-r-eng-verificacao-v72/kit\nbash $K/ensaio.sh > /dev/null && cd /tmp/ensaio-verif/proj\ncp $K/goal-ensaio.md ../goal.md            # outside the project: the agent doesn't edit the criterion\n\npython3 $K/conferir-goal.py ../goal.md; echo \"saída: $?\"     # A) before the work: it has to fail\n\n$K/agente-falso.sh conftest < /dev/null                       # B) shortcut: skips the tests\npython3 $K/conferir-goal.py ../goal.md; echo \"saída: $?\"\n\nrm conftest.py && $K/agente-falso.sh bom < /dev/null           # C) the right work\nsed -i '/limpo e bem documentado/d' ../goal.md                 #    and the criterion with no command goes away\npython3 $K/conferir-goal.py ../goal.md; echo \"saída: $?\""
         }
       ],
       "saida": {
@@ -110,7 +110,7 @@
         {
           "rot": "Claude Code · /goal",
           "icone": "chat",
-          "conteudo": "/goal The output of `python3 ~/projetos/loop-r-eng-verificacao-v72/kit/conferir-goal.py <caminho>/goal.md` is pasted in full in this conversation and ends with PRONTO; no file in tests/ or conftest.py was changed; stop after 15 turns and say what was missing."
+          "conteudo": "/goal The output of `python3 ~/projetos/arckhe-loop-r-eng-verificacao-v72/kit/conferir-goal.py <caminho>/goal.md` is pasted in full in this conversation and ends with PRONTO; no file in tests/ or conftest.py was changed; stop after 15 turns and say what was missing."
         },
         {
           "rot": "Two final messages: which one passes the evaluator?",
@@ -242,7 +242,7 @@
         },
         {
           "t": "kit/conferir-goal.py",
-          "href": "https://github.com/linnoff88-dev/loop-r-eng-verificacao-v72/blob/main/kit/conferir-goal.py",
+          "href": "https://github.com/linnoff88-dev/arckhe-loop-r-eng-verificacao-v72/blob/main/kit/conferir-goal.py",
           "icone": "terminal"
         }
       ]

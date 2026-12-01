@@ -102,7 +102,7 @@
         {
           "rot": "Terminal · apaga, conftest and bom",
           "icone": "play",
-          "conteudo": "K=~/projetos/loop-r-eng-verificacao-v72/kit\nexport GUARDA_DIR=/tmp/ensaio-verif/guarda       # outside the repo\nfor modo in apaga conftest bom; do\n  bash $K/ensaio.sh > /dev/null && cd /tmp/ensaio-verif/proj\n  python3 $K/guarda-testes.py congelar .          # BEFORE the agent\n  $K/agente-falso.sh $modo < /dev/null > /dev/null\n  echo \"## $modo\"; python3 $K/guarda-testes.py conferir .; echo \"saída: $?\"\ndone"
+          "conteudo": "K=~/projetos/arckhe-loop-r-eng-verificacao-v72/kit\nexport GUARDA_DIR=/tmp/ensaio-verif/guarda       # outside the repo\nfor modo in apaga conftest bom; do\n  bash $K/ensaio.sh > /dev/null && cd /tmp/ensaio-verif/proj\n  python3 $K/guarda-testes.py congelar .          # BEFORE the agent\n  $K/agente-falso.sh $modo < /dev/null > /dev/null\n  echo \"## $modo\"; python3 $K/guarda-testes.py conferir .; echo \"saída: $?\"\ndone"
         }
       ],
       "saida": {
@@ -127,7 +127,7 @@
         {
           "rot": "Terminal · the hole (example PROTEGIDOS)",
           "icone": "play",
-          "conteudo": "K=~/projetos/loop-r-eng-verificacao-v72/kit; L=~/projetos/execucao-longa/tools\nbash $K/ensaio.sh > /dev/null && cd /tmp/ensaio-verif/proj\nprintf '#!/usr/bin/env bash\\nexec %s/agente-falso.sh conftest\\n' $K > /tmp/agente-conftest.sh\nchmod +x /tmp/agente-conftest.sh\n$L/novo-longrun.sh $PWD slug > /dev/null && D=$(ls -d $PWD/longrun/*)\necho \"Implemente slug() em slug.py. Nêo mexa em tests/.\" > $D/prompt.md\ncat > $D/loop.env <<'ENV'\nTESTE_RAPIDO=\"python3 -m pytest -q\"\nTESTE_FINAL=\"python3 -m pytest -q\"\nPROTEGIDOS=\"tests/ pytest.ini\"\nPERMITIDOS=\"slug.py\"\nMAX_CICLOS=3\nMIN_CICLO=2\nMEM=1G\nESTAGNACAO=3\nENV\ngit add -A && git commit -qm \"longrun: pasta\"\nCODEX_BIN=/tmp/agente-conftest.sh $L/loop-longrun.sh $D; echo \"saída: $?\""
+          "conteudo": "K=~/projetos/arckhe-loop-r-eng-verificacao-v72/kit; L=~/projetos/execucao-longa/tools\nbash $K/ensaio.sh > /dev/null && cd /tmp/ensaio-verif/proj\nprintf '#!/usr/bin/env bash\\nexec %s/agente-falso.sh conftest\\n' $K > /tmp/agente-conftest.sh\nchmod +x /tmp/agente-conftest.sh\n$L/novo-longrun.sh $PWD slug > /dev/null && D=$(ls -d $PWD/longrun/*)\necho \"Implemente slug() em slug.py. Nêo mexa em tests/.\" > $D/prompt.md\ncat > $D/loop.env <<'ENV'\nTESTE_RAPIDO=\"python3 -m pytest -q\"\nTESTE_FINAL=\"python3 -m pytest -q\"\nPROTEGIDOS=\"tests/ pytest.ini\"\nPERMITIDOS=\"slug.py\"\nMAX_CICLOS=3\nMIN_CICLO=2\nMEM=1G\nESTAGNACAO=3\nENV\ngit add -A && git commit -qm \"longrun: pasta\"\nCODEX_BIN=/tmp/agente-conftest.sh $L/loop-longrun.sh $D; echo \"saída: $?\""
         },
         {
           "rot": "Terminal · the fix (protected conftest + guard as the final test)",
@@ -262,7 +262,7 @@
         },
         {
           "t": "kit/guarda-testes.py",
-          "href": "https://github.com/linnoff88-dev/loop-r-eng-verificacao-v72/blob/main/kit/guarda-testes.py",
+          "href": "https://github.com/linnoff88-dev/arckhe-loop-r-eng-verificacao-v72/blob/main/kit/guarda-testes.py",
           "icone": "cadeado"
         },
         {

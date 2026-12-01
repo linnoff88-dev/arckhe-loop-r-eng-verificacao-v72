@@ -61,7 +61,7 @@
         {
           "rot": "Terminal · 10 casos × 3 tentativas",
           "icone": "play",
-          "conteudo": "E=~/projetos/loop-r-eng-verificacao-v72/kit/evals; mkdir -p /tmp/ensaio-evals\nTRIAGEM_RUIDO=0.25 python3 $E/rodar-evals.py --agente \"python3 $E/agente-triagem-falso.py\" \\\n  --k 3 --saida /tmp/ensaio-evals/k3.tsv > /dev/null\npython3 $E/passk.py /tmp/ensaio-evals/k3.tsv"
+          "conteudo": "E=~/projetos/arckhe-loop-r-eng-verificacao-v72/kit/evals; mkdir -p /tmp/ensaio-evals\nTRIAGEM_RUIDO=0.25 python3 $E/rodar-evals.py --agente \"python3 $E/agente-triagem-falso.py\" \\\n  --k 3 --saida /tmp/ensaio-evals/k3.tsv > /dev/null\npython3 $E/passk.py /tmp/ensaio-evals/k3.tsv"
         }
       ],
       "saida": {
@@ -211,7 +211,7 @@
         { "t": "Anthropic: Demystifying evals for AI agents (09/01/2026)", "href": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents", "icone": "lupa" },
         { "t": "METR: notas (passa no SWE-bench × seria aceito)", "href": "https://metr.org/notes/", "icone": "arquivo" },
         { "t": "METR: horizontes de tempo", "href": "https://metr.org/time-horizons/", "icone": "relogio" },
-        { "t": "kit/evals/passk.py", "href": "https://github.com/linnoff88-dev/loop-r-eng-verificacao-v72/blob/main/kit/evals/passk.py", "icone": "terminal" }
+        { "t": "kit/evals/passk.py", "href": "https://github.com/linnoff88-dev/arckhe-loop-r-eng-verificacao-v72/blob/main/kit/evals/passk.py", "icone": "terminal" }
       ]
     }
   ]

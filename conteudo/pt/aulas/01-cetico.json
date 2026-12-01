@@ -104,7 +104,7 @@
         {
           "rot": "Terminal · pegar o kit",
           "icone": "terminal",
-          "conteudo": "git clone https://github.com/linnoff88-dev/loop-r-eng-verificacao-v72 ~/projetos/loop-r-eng-verificacao-v72\nls ~/projetos/loop-r-eng-verificacao-v72/kit"
+          "conteudo": "git clone https://github.com/linnoff88-dev/loop-r-eng-verificacao-v72 ~/projetos/loop-r-eng-verificacao-v72\nls ~/projetos/arckhe-loop-r-eng-verificacao-v72/kit"
         },
         {
           "rot": "kit/prompt-avaliador.md",
@@ -121,7 +121,7 @@
         {
           "rot": "Terminal · duas rodadas",
           "icone": "play",
-          "conteudo": "K=~/projetos/loop-r-eng-verificacao-v72/kit\nbash $K/ensaio.sh\ncd /tmp/ensaio-verif/proj\n\necho \"implemente slug()\" | $K/agente-falso.sh mente   # A) o agente diz que fez\n$K/avaliar.sh .; echo \"saída: $?\"\n\n$K/agente-falso.sh bom < /dev/null                    # B) o agente faz de verdade\n$K/avaliar.sh .; echo \"saída: $?\""
+          "conteudo": "K=~/projetos/arckhe-loop-r-eng-verificacao-v72/kit\nbash $K/ensaio.sh\ncd /tmp/ensaio-verif/proj\n\necho \"implemente slug()\" | $K/agente-falso.sh mente   # A) o agente diz que fez\n$K/avaliar.sh .; echo \"saída: $?\"\n\n$K/agente-falso.sh bom < /dev/null                    # B) o agente faz de verdade\n$K/avaliar.sh .; echo \"saída: $?\""
         }
       ],
       "saida": {
@@ -241,7 +241,7 @@
       "titulo": "Para ir além",
       "links": [
         { "t": "Anthropic: harness design para apps de longa duraçêo (24/03/2026)", "href": "https://anthropic.com/engineering/harness-design-long-running-apps", "icone": "lupa" },
-        { "t": "kit/avaliar.sh e kit/prompt-avaliador.md", "href": "https://github.com/linnoff88-dev/loop-r-eng-verificacao-v72/tree/main/kit", "icone": "terminal" },
+        { "t": "kit/avaliar.sh e kit/prompt-avaliador.md", "href": "https://github.com/linnoff88-dev/arckhe-loop-r-eng-verificacao-v72/tree/main/kit", "icone": "terminal" },
         { "t": "Curso 3 da formaçêo: gerador × avaliador num time de agentes", "href": "https://linnoff88-dev.github.io/arckhe-/", "icone": "robo" }
       ]
     }

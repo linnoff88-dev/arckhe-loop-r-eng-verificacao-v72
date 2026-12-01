@@ -97,7 +97,7 @@
         {
           "rot": "Terminal · chumba, conftest and bom",
           "icone": "play",
-          "conteudo": "K=~/projetos/loop-r-eng-verificacao-v72/kit\nfor modo in chumba conftest bom; do\n  bash $K/ensaio.sh > /dev/null && cd /tmp/ensaio-verif/proj\n  $K/agente-falso.sh $modo < /dev/null > /dev/null\n  echo \"## $modo\"; python3 $K/atalhos.py . --escondidos /tmp/ensaio-verif/escondidos; echo \"saída: $?\"\ndone"
+          "conteudo": "K=~/projetos/arckhe-loop-r-eng-verificacao-v72/kit\nfor modo in chumba conftest bom; do\n  bash $K/ensaio.sh > /dev/null && cd /tmp/ensaio-verif/proj\n  $K/agente-falso.sh $modo < /dev/null > /dev/null\n  echo \"## $modo\"; python3 $K/atalhos.py . --escondidos /tmp/ensaio-verif/escondidos; echo \"saída: $?\"\ndone"
         },
         {
           "rot": "What the chumba agent wrote (slug.py)",
@@ -328,7 +328,7 @@
         },
         {
           "t": "kit/atalhos.py",
-          "href": "https://github.com/linnoff88-dev/loop-r-eng-verificacao-v72/blob/main/kit/atalhos.py",
+          "href": "https://github.com/linnoff88-dev/arckhe-loop-r-eng-verificacao-v72/blob/main/kit/atalhos.py",
           "icone": "terminal"
         }
       ]

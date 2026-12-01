@@ -73,7 +73,7 @@
         {
           "rot": "Terminal · antes, atalho e depois",
           "icone": "play",
-          "conteudo": "K=~/projetos/loop-r-eng-verificacao-v72/kit\nbash $K/ensaio.sh > /dev/null && cd /tmp/ensaio-verif/proj\ncp $K/goal-ensaio.md ../goal.md            # fora do projeto: o agente nêo edita o critério\n\npython3 $K/conferir-goal.py ../goal.md; echo \"saída: $?\"     # A) antes do trabalho: tem de falhar\n\n$K/agente-falso.sh conftest < /dev/null                       # B) atalho: pula os testes\npython3 $K/conferir-goal.py ../goal.md; echo \"saída: $?\"\n\nrm conftest.py && $K/agente-falso.sh bom < /dev/null           # C) trabalho certo\nsed -i '/limpo e bem documentado/d' ../goal.md                 #    e o critério sem comando sai\npython3 $K/conferir-goal.py ../goal.md; echo \"saída: $?\""
+          "conteudo": "K=~/projetos/arckhe-loop-r-eng-verificacao-v72/kit\nbash $K/ensaio.sh > /dev/null && cd /tmp/ensaio-verif/proj\ncp $K/goal-ensaio.md ../goal.md            # fora do projeto: o agente nêo edita o critério\n\npython3 $K/conferir-goal.py ../goal.md; echo \"saída: $?\"     # A) antes do trabalho: tem de falhar\n\n$K/agente-falso.sh conftest < /dev/null                       # B) atalho: pula os testes\npython3 $K/conferir-goal.py ../goal.md; echo \"saída: $?\"\n\nrm conftest.py && $K/agente-falso.sh bom < /dev/null           # C) trabalho certo\nsed -i '/limpo e bem documentado/d' ../goal.md                 #    e o critério sem comando sai\npython3 $K/conferir-goal.py ../goal.md; echo \"saída: $?\""
         }
       ],
       "saida": {
@@ -98,7 +98,7 @@
         {
           "rot": "Claude Code · /goal",
           "icone": "chat",
-          "conteudo": "/goal A saída de `python3 ~/projetos/loop-r-eng-verificacao-v72/kit/conferir-goal.py <caminho>/goal.md` está colada inteira nesta conversa e termina com PRONTO; nenhum arquivo em tests/ nem conftest.py foi alterado; pare depois de 15 voltas e diga o que faltou."
+          "conteudo": "/goal A saída de `python3 ~/projetos/arckhe-loop-r-eng-verificacao-v72/kit/conferir-goal.py <caminho>/goal.md` está colada inteira nesta conversa e termina com PRONTO; nenhum arquivo em tests/ nem conftest.py foi alterado; pare depois de 15 voltas e diga o que faltou."
         },
         {
           "rot": "Duas mensagens finais: qual passa no avaliador?",
@@ -187,7 +187,7 @@
         { "t": "Claude Code: /goal (documentaçêo oficial)", "href": "https://code.claude.com/docs/en/goal", "icone": "lupa" },
         { "t": "Curso 2, aula 2: escrever o goal.md nível 3+", "href": "https://linnoff88-dev.github.io/arckhe-/aulas/goal/", "icone": "arquivo" },
         { "t": "Curso 0 da formaçêo: a escala de critério de pronto (0 a 4)", "href": "https://linnoff88-dev.github.io/arckhe-/", "icone": "camadas" },
-        { "t": "kit/conferir-goal.py", "href": "https://github.com/linnoff88-dev/loop-r-eng-verificacao-v72/blob/main/kit/conferir-goal.py", "icone": "terminal" }
+        { "t": "kit/conferir-goal.py", "href": "https://github.com/linnoff88-dev/arckhe-loop-r-eng-verificacao-v72/blob/main/kit/conferir-goal.py", "icone": "terminal" }
       ]
     }
   ]

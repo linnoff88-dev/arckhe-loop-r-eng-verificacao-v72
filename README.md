@@ -1,8 +1,8 @@
 ï»¿# VerificaêÂ§êÂ£o e Evals ê¢â¬â FormaêÂ§êÂ£o LOOP-R Engenharia (curso 1 de 6)
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 
@@ -28,7 +28,7 @@ Scripts pequenos (python3 + pytest + git). Todos têÂªm um ensaio sem custo 
 
 ```bash
 git clone https://github.com/linnoff88-dev/loop-r-eng-verificacao-v72 ~/projetos/loop-r-eng-verificacao-v72
-K=~/projetos/loop-r-eng-verificacao-v72/kit && bash $K/ensaio.sh
+K=~/projetos/arckhe-loop-r-eng-verificacao-v72/kit && bash $K/ensaio.sh
 ```
 
 ## Gerar o site
@@ -38,6 +38,6 @@ ConteêÂºdo em `conteudo/<idioma>/` (JSON). O HTML êÂ© gerado: `python3
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>

@@ -109,7 +109,7 @@
         {
           "rot": "Terminal · ensaio: versêo 1 contra versêo 2",
           "icone": "play",
-          "conteudo": "E=~/projetos/loop-r-eng-verificacao-v72/kit/evals; mkdir -p /tmp/ensaio-evals\nA=\"python3 $E/agente-triagem-falso.py\"\nTRIAGEM_VERSAO=1 python3 $E/rodar-evals.py --agente \"$A\" --saida /tmp/ensaio-evals/v1.tsv; echo \"saída: $?\"\nTRIAGEM_VERSAO=2 python3 $E/rodar-evals.py --agente \"$A\" --saida /tmp/ensaio-evals/v2.tsv \\\n  --base /tmp/ensaio-evals/v1.tsv; echo \"saída: $?\""
+          "conteudo": "E=~/projetos/arckhe-loop-r-eng-verificacao-v72/kit/evals; mkdir -p /tmp/ensaio-evals\nA=\"python3 $E/agente-triagem-falso.py\"\nTRIAGEM_VERSAO=1 python3 $E/rodar-evals.py --agente \"$A\" --saida /tmp/ensaio-evals/v1.tsv; echo \"saída: $?\"\nTRIAGEM_VERSAO=2 python3 $E/rodar-evals.py --agente \"$A\" --saida /tmp/ensaio-evals/v2.tsv \\\n  --base /tmp/ensaio-evals/v1.tsv; echo \"saída: $?\""
         }
       ],
       "saida": {
@@ -230,7 +230,7 @@
       "links": [
         { "t": "Anthropic: Demystifying evals for AI agents (09/01/2026)", "href": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents", "icone": "lupa" },
         { "t": "LOOP-R: mediçêo, evals e guarda-corpos", "href": "https://github.com/linnoff88-dev/loop-r/blob/main/docs/05-medicao-evals-guardrails.md", "icone": "arquivo" },
-        { "t": "kit/evals/ (casos, prompt, runner e agente falso)", "href": "https://github.com/linnoff88-dev/loop-r-eng-verificacao-v72/tree/main/kit/evals", "icone": "terminal" }
+        { "t": "kit/evals/ (casos, prompt, runner e agente falso)", "href": "https://github.com/linnoff88-dev/arckhe-loop-r-eng-verificacao-v72/tree/main/kit/evals", "icone": "terminal" }
       ]
     }
   ]

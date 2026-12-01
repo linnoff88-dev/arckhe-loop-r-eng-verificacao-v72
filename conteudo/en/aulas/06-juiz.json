@@ -100,7 +100,7 @@
         {
           "rot": "Terminal · rehearsal with the fake judge",
           "icone": "play",
-          "conteudo": "J=~/projetos/loop-r-eng-verificacao-v72/kit/juiz\npython3 $J/juiz.py --rep 3 --saida /tmp/juiz-falso.csv\npython3 $J/calibrar.py $J/humano.csv /tmp/juiz-falso.csv; echo \"saída: $?\""
+          "conteudo": "J=~/projetos/arckhe-loop-r-eng-verificacao-v72/kit/juiz\npython3 $J/juiz.py --rep 3 --saida /tmp/juiz-falso.csv\npython3 $J/calibrar.py $J/humano.csv /tmp/juiz-falso.csv; echo \"saída: $?\""
         }
       ],
       "saida": {
@@ -269,7 +269,7 @@
         },
         {
           "t": "kit/juiz/ (rubric, judge, calibration)",
-          "href": "https://github.com/linnoff88-dev/loop-r-eng-verificacao-v72/tree/main/kit/juiz",
+          "href": "https://github.com/linnoff88-dev/arckhe-loop-r-eng-verificacao-v72/tree/main/kit/juiz",
           "icone": "terminal"
         }
       ]

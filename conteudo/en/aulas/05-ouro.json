@@ -121,7 +121,7 @@
         {
           "rot": "Terminal · rehearsal: version 1 against version 2",
           "icone": "play",
-          "conteudo": "E=~/projetos/loop-r-eng-verificacao-v72/kit/evals; mkdir -p /tmp/ensaio-evals\nA=\"python3 $E/agente-triagem-falso.py\"\nTRIAGEM_VERSAO=1 python3 $E/rodar-evals.py --agente \"$A\" --saida /tmp/ensaio-evals/v1.tsv; echo \"saída: $?\"\nTRIAGEM_VERSAO=2 python3 $E/rodar-evals.py --agente \"$A\" --saida /tmp/ensaio-evals/v2.tsv \\\n  --base /tmp/ensaio-evals/v1.tsv; echo \"saída: $?\""
+          "conteudo": "E=~/projetos/arckhe-loop-r-eng-verificacao-v72/kit/evals; mkdir -p /tmp/ensaio-evals\nA=\"python3 $E/agente-triagem-falso.py\"\nTRIAGEM_VERSAO=1 python3 $E/rodar-evals.py --agente \"$A\" --saida /tmp/ensaio-evals/v1.tsv; echo \"saída: $?\"\nTRIAGEM_VERSAO=2 python3 $E/rodar-evals.py --agente \"$A\" --saida /tmp/ensaio-evals/v2.tsv \\\n  --base /tmp/ensaio-evals/v1.tsv; echo \"saída: $?\""
         }
       ],
       "saida": {
@@ -281,7 +281,7 @@
         },
         {
           "t": "kit/evals/ (cases, prompt, runner, and fake agent)",
-          "href": "https://github.com/linnoff88-dev/loop-r-eng-verificacao-v72/tree/main/kit/evals",
+          "href": "https://github.com/linnoff88-dev/arckhe-loop-r-eng-verificacao-v72/tree/main/kit/evals",
           "icone": "terminal"
         }
       ]
