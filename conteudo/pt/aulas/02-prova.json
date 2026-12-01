@@ -185,8 +185,8 @@
       "titulo": "Para ir além",
       "links": [
         { "t": "Claude Code: /goal (documentaçêo oficial)", "href": "https://code.claude.com/docs/en/goal", "icone": "lupa" },
-        { "t": "Curso 2, aula 2: escrever o goal.md nível 3+", "href": "https://linnoff88-dev.github.io/arckhe-/aulas/goal/", "icone": "arquivo" },
-        { "t": "Curso 0 da formaçêo: a escala de critério de pronto (0 a 4)", "href": "https://linnoff88-dev.github.io/arckhe-/", "icone": "camadas" },
+        { "t": "Curso 2, aula 2: escrever o goal.md nível 3+", "href": "https://linnoff88-dev.github.io/arckhe-loop-r-eng-verificacao-v72/arckhe-/aulas/goal/", "icone": "arquivo" },
+        { "t": "Curso 0 da formaçêo: a escala de critério de pronto (0 a 4)", "href": "https://linnoff88-dev.github.io/arckhe-loop-r-eng-verificacao-v72/arckhe-/", "icone": "camadas" },
         { "t": "kit/conferir-goal.py", "href": "https://github.com/linnoff88-dev/arckhe-loop-r-eng-verificacao-v72/blob/main/kit/conferir-goal.py", "icone": "terminal" }
       ]
     }

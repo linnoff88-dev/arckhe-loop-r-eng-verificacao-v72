@@ -125,7 +125,7 @@
         {
           "rot": "Terminal · get the kit",
           "icone": "terminal",
-          "conteudo": "git clone https://github.com/linnoff88-dev/loop-r-eng-verificacao-v72 ~/projetos/loop-r-eng-verificacao-v72\nls ~/projetos/arckhe-loop-r-eng-verificacao-v72/kit"
+          "conteudo": "git clone https://github.com/linnoff88-dev/arckhe-loop-r-eng-verificacao-v72 ~/projetos/loop-r-eng-verificacao-v72\nls ~/projetos/arckhe-loop-r-eng-verificacao-v72/kit"
         },
         {
           "rot": "kit/prompt-avaliador.md (translation for reading; the file in the kit is in Portuguese)",
@@ -302,7 +302,7 @@
         },
         {
           "t": "Course 3 of the track: generator × evaluator in a team of agents",
-          "href": "https://linnoff88-dev.github.io/arckhe-/en/",
+          "href": "https://linnoff88-dev.github.io/arckhe-loop-r-eng-verificacao-v72/arckhe-/en/",
           "icone": "robo"
         }
       ]
