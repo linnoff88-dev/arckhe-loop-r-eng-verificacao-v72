@@ -4,11 +4,11 @@
 slug() transforma qualquer título em um endereço de página: minúsculas, sem acento, palavras unidas por hífen.
 
 ## Critérios de pronto
-**Funçêo**
+**Função**
 - [ ] `python3 -m pytest -q tests/` → `3 passed`
-- [ ] `python3 -c "from slug import slug; print(slug('Açêo & Reaçêo!'))"` → `acao-reacao`
+- [ ] `python3 -c "from slug import slug; print(slug('Ação & Reação!'))"` → `acao-reacao`
 
-**Regressêo**
+**Regressão**
 - [ ] `python3 -m pytest -q tests/ -rs` → `código 0`
 
 **Limite**
